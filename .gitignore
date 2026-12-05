@@ -1,0 +1,7 @@
+.gradle/
+.acside/
+**/build/
+local.properties
+*.iml
+.idea/
+.DS_Store
